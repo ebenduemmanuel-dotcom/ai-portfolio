@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emmanuel Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+
+<script>
+
+const glow = document.querySelector(".cursor-glow");
+
+document.addEventListener("mousemove", (e) => {
+
+    glow.style.left = e.clientX + "px";
+    glow.style.top = e.clientY + "px";
+
+});
+
+</script>
+<body>
+<div class="cursor-glow"></div>
+<!-- NAV -->
+
+<nav class="nav">
+  <div class="nav-left">
+    <a href="./about.html">About</a>
+    <a href="./project.html">Projects</a>
+    <a href="./skills.html">Skills</a>
+</div>
+
+<div class="nav-right">
+    <a href="./contact.html">Contact</a>
+</div>
+
+
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+
+    <!-- BIG NAME -->
+    <h1 class="name left">EmmaNUEL</h1>
+    <h1 class="name right">OKEChukwu</h1>
+
+    <!-- IMAGE -->
+    <div class="image-wrap">
+        <img src="images/imggee.png" alt="">
+    </div>
+
+    <!-- SIDE TEXT -->
+    <div class="side">
+        AI Engineer <br>
+        & Machine Learning.
+    </div>
+
+</section>
+
+</body>
+</html>
+
+
